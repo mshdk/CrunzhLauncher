@@ -1,0 +1,30 @@
+# Local project plan
+/PLAN.md
+
+# Swift builds, test results and distribution
+/.build/
+/build/
+/DerivedData/
+*.app/
+*.dSYM/
+*.xcarchive/
+*.xcresult/
+*.profraw
+*.profdata
+/CrunzhLauncher.zip
+
+# macOS and per-user Xcode settings
+.DS_Store
+._*
+xcuserdata/
+*.xcuserstate
+
+# Local shortcuts, environment and signing credentials
+/config.json
+.env
+.env.*
+!.env.example
+*.p12
+*.p8
+*.keychain-db
+*.provisionprofile
